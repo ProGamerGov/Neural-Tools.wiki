@@ -20,7 +20,7 @@ Gatys' iPython code names the images with the parameters used to create them, an
 
 ### Combine 2 images with fine and coarse scale:
 
-![](https://i.imgur.com/Zy0zWUdl.jpg)
+![](https://i.imgur.com/Zy0zWUd.jpg)
 
 low res and hr res: https://imgur.com/a/D7AcK
 
@@ -43,7 +43,7 @@ iPython terminal output: https://gist.github.com/ProGamerGov/a613c42514b9059ebc8
 
 ### norm net:
 
-![](https://i.imgur.com/fsqGmJfl.jpg)
+![](https://i.imgur.com/fsqGmJf.jpg)
 
 low res and hr res: https://imgur.com/a/oTB1k
 
@@ -65,7 +65,7 @@ iPython terminal output: https://gist.github.com/ProGamerGov/3d8f8ffdbde5f8ec69c
 
 ### Naive scale combination:
 
-![](https://i.imgur.com/UmfCfw5l.jpg)
+![](https://i.imgur.com/UmfCfw5.jpg)
 
 low res and hr res: https://imgur.com/a/LbqJQ
 
