@@ -1,3 +1,16 @@
+---
+
+Images used: 
+
+
+fig4_content.jpg: https://github.com/leongatys/NeuralImageSynthesis/blob/master/Images/ControlPaper/fig4_content.jpg
+
+Fine style: https://github.com/leongatys/NeuralImageSynthesis/blob/master/Images/ControlPaper/fig4_style2.jpg
+
+Course style: https://github.com/leongatys/NeuralImageSynthesis/blob/master/Images/ControlPaper/fig4_style3.jpg
+
+
+---
 
 ### Low Res Stylemix Image: 
 
@@ -22,3 +35,5 @@ th neural_style.lua -style_weight 2.0E+08 -content_weight 1.0E+05 -output_image 
 ```
 th neural_style.lua -style_weight 2.0E+08 -content_weight 1.0E+05 -output_image out_final_hr.png -num_iterations 550 -content_image fig4_content.jpg -init_image out_final.png -style_image out5_hr_2100.png -image_size 1536 -save_iter 0 -print_iter 50 -seed 876 -init image -backend cudnn -cudnn_autotune
 ```
+
+---
