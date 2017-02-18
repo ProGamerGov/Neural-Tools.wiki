@@ -1,6 +1,6 @@
 ---
 
-# Scale Control:
+# Scale Control Examples:
 
 ---
 
