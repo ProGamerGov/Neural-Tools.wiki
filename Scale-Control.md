@@ -8,7 +8,7 @@
 
 ![](https://i.imgur.com/j13tVDT.jpg)
 
-Colored coarse style image: 
+## Colored coarse style image: 
 
 ![](https://i.imgur.com/uC6sjF9.png)
 
@@ -29,6 +29,32 @@ Colored coarse style image:
 ![](https://i.imgur.com/Vo9p96O.png)
 
 ---
+
+
+
+## Content Image: 
+
+![](https://i.imgur.com/eoX7f3I.jpg)
+
+## Uncolored fine style image: 
+
+![](https://i.imgur.com/j13tVDT.jpg)
+
+## Colored fine style image: 
+
+![](https://i.imgur.com/uC6sjF9.png)
+
+## Uncolored coarse style image:
+![](https://i.imgur.com/ri7TleI.jpg)
+
+## Colored coarse style image: 
+
+![](https://i.imgur.com/xpBjqdx.png)
+
+## Stylemix image composed of the colored coarse and colored fine style images:
+
+
+## The final output image:
 
 ![](https://i.imgur.com/r2KRCf9.png) 
 
