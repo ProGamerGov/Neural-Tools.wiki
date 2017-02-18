@@ -1,6 +1,6 @@
 ---
 
-Images used: 
+### Images used: 
 
 
 fig4_content.jpg: https://github.com/leongatys/NeuralImageSynthesis/blob/master/Images/ControlPaper/fig4_content.jpg
@@ -11,6 +11,8 @@ Course style: https://github.com/leongatys/NeuralImageSynthesis/blob/master/Imag
 
 
 ---
+
+### Linear Color Transfer: 
 
 ```
 python linear-color-transfer.py --target_image coarse_style.png --source_image fig4_content.jpg --output_image coarse_pca.png
