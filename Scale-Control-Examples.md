@@ -4,7 +4,7 @@
 
 ---
 
-These examples were created with [Neural-Style](https://github.com/jcjohnson/neural-style).
+* These examples were created with [Neural-Style](https://github.com/jcjohnson/neural-style).
 
 ---
 
