@@ -4,6 +4,8 @@
 
 ---
 
+Examining the outputs produced by [ColourControl.ipynb](https://github.com/leongatys/NeuralImageSynthesis/blob/master/ExampleNotebooks/ColourControl.ipynb):
+
 ---
 
 # From the research paper: 
