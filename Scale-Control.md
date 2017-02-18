@@ -6,6 +6,8 @@ Uncolored coarse style image:
 
 ![](https://i.imgur.com/j13tVDT.jpg)
 
+Colored coarse style image: 
+
 ![](https://i.imgur.com/uC6sjF9.png)
 
 
