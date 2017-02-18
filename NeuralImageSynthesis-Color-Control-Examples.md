@@ -8,6 +8,12 @@ Examining the outputs produced by [ColourControl.ipynb](https://github.com/leong
 
 ---
 
+![](https://i.imgur.com/MICNwql.jpg)
+
+![](https://i.imgur.com/yJyZbf8.jpg)
+
+---
+
 # From the research paper: 
 
 ---
