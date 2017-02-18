@@ -1,3 +1,9 @@
+Content Image: 
+
+![](https://i.imgur.com/eoX7f3I.jpg)
+
+Uncolored coarse style image: 
+
 ![](https://i.imgur.com/j13tVDT.jpg)
 
 ![](https://i.imgur.com/uC6sjF9.png)
