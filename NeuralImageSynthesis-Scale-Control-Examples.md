@@ -1,5 +1,9 @@
 ---
 
+# Images From The Research Paper's Code With [NeuralImageSynthesis](https://github.com/leongatys/NeuralImageSynthesis):
+
+---
+
 Examining the outputs produced by [ScaleControl.ipynb](https://github.com/leongatys/NeuralImageSynthesis/blob/master/ExampleNotebooks/ScaleControl.ipynb):
 
 ---
@@ -121,3 +125,12 @@ spimg_fig4_style2.jpg_simg_fig4_style3.jpg_pt_layer_relu2_1_sz_512_model_org_pad
 
 ---
 
+# Images From The Research Paper: 
+
+---
+
+Screenshot from the research paper: 
+
+![](https://i.imgur.com/9YZWMB8l.png)
+
+---
