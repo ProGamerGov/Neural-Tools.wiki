@@ -12,16 +12,30 @@ Course style: https://github.com/leongatys/NeuralImageSynthesis/blob/master/Imag
 
 ---
 
+```
+python linear-color-transfer.py --target_image coarse_style.png --source_image fig4_content.jpg --output_image coarse_pca.png
+```
+
+```
+python linear-color-transfer.py --target_image fine_style.png --source_image fig4_content.jpg --output_image fine_pca.png`
+```
+
+
+
+
+
+---
+
 ### Low Res Stylemix Image: 
 
 ```
-th neural_style.lua -tv_weight 0 -image_size 1296 -content_weight 0E+00 -style_weight 1.0E+05 -output_image out5_hr.png -num_iterations 550 -content_image result_2.png -style_image result.png -content_layers relu2_1,relu4_2 -style_layers relu2_1,relu4_2 -save_iter 0 -print_iter 50 -seed 876 -init image -backend cudnn -cudnn_autotune
+th neural_style.lua -tv_weight 0 -image_size 1296 -content_weight 0E+00 -style_weight 1.0E+05 -output_image out5_hr.png -num_iterations 550 -content_image fine_pca.png -style_image coarse_pca.png -content_layers relu2_1,relu4_2 -style_layers relu2_1,relu4_2 -save_iter 0 -print_iter 50 -seed 876 -init image -backend cudnn -cudnn_autotune
 ```
 
 ### High Res Stylemix Image: 
 
 ```
-th neural_style.lua -init_image out5_hr.png -tv_weight 0 -image_size 1296 -content_weight 0E+00 -style_weight 1.0E+05 -output_image out5_hr_2100.png -num_iterations 550 -content_image result_2.png -style_image result.png -content_layers relu2_1,relu4_2 -style_layers relu2_1,relu4_2 -save_iter 0 -print_iter 50 -seed 876 -init image -backend cudnn -cudnn_autotune
+th neural_style.lua -init_image out5_hr.png -tv_weight 0 -image_size 1296 -content_weight 0E+00 -style_weight 1.0E+05 -output_image out5_hr_2100.png -num_iterations 550 -content_image fine_pca.png -style_image coarse_pca.png -content_layers relu2_1,relu4_2 -style_layers relu2_1,relu4_2 -save_iter 0 -print_iter 50 -seed 876 -init image -backend cudnn -cudnn_autotune
 ```
 
 ### Low Res Output Image: 
