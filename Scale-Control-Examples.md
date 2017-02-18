@@ -4,6 +4,10 @@
 
 ---
 
+These examples were created with [Neural-Style](https://github.com/jcjohnson/neural-style).
+
+---
+
 ## Content Image: 
 
 ![](https://i.imgur.com/eoX7f3I.jpg)
