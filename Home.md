@@ -10,5 +10,3 @@ Welcome to the Neural-Tools wiki!
 
 * [NeuralImageSynthesis Color Control Examples](https://github.com/ProGamerGov/Neural-Tools/wiki/NeuralImageSynthesis-Color-Control-Examples)
 
-# **Spatial Control:**
-
