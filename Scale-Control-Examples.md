@@ -56,11 +56,11 @@
 ![](https://i.imgur.com/uC6sjF9.png)
 
 ## Uncolored coarse style image:
-![](https://i.imgur.com/ri7TleI.jpg)
+![](https://i.imgur.com/ri7TleIl.jpg)
 
 ## Colored coarse style image: 
 
-![](https://i.imgur.com/xpBjqdx.png)
+![](https://i.imgur.com/xpBjqdxl.png)
 
 ## Stylemix image composed of the colored coarse and colored fine style images:
 
