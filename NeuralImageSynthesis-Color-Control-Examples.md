@@ -28,6 +28,9 @@ Name:
 cimg_fig3_content.jpg_simg_fig3_style1.jpg_cpm_lum_sz_512_hrsz_1024_model_norm_pad_layers_relu1_1,relu2_1,relu3_1,relu4_1,relu5_1,relu4_2_sw_2.0E+08_cw_1.0E+06_init_image.jpg
 ```
 
+
+iPython terminal output: https://gist.github.com/ProGamerGov/fbd79fda4f7c0753961db054b3b1a04b
+
 ---
 
 # From the research paper: 
