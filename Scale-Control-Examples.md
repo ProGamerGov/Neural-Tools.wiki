@@ -64,7 +64,7 @@
 
 ## Stylemix image composed of the colored coarse and colored fine style images:
 
-![](https://i.imgur.com/5292l2X.png)
+![](https://i.imgur.com/5292l2Xl.png)
 
 ## The final output image:
 
