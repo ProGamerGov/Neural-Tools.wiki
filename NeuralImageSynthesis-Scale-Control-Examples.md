@@ -1,3 +1,5 @@
+---
+
 Examining the outputs produced by [ScaleControl.ipynb](https://github.com/leongatys/NeuralImageSynthesis/blob/master/ExampleNotebooks/ScaleControl.ipynb):
 
 ---
