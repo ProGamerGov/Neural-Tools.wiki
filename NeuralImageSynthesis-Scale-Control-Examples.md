@@ -131,6 +131,6 @@ spimg_fig4_style2.jpg_simg_fig4_style3.jpg_pt_layer_relu2_1_sz_512_model_org_pad
 
 Screenshot from the research paper: 
 
-![](https://i.imgur.com/9YZWMB8l.png)
+![](https://i.imgur.com/9YZWMB8.png)
 
 ---
