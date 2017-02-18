@@ -6,6 +6,9 @@
 
 * These examples were created with [Neural-Style](https://github.com/jcjohnson/neural-style).
 
+* The scale control method used, comes from Leon Gatys' [Controlling Perceptual Factors in Neural Style Transfer](https://arxiv.org/abs/1611.07865)" research paper.
+
+
 ---
 
 ## Content Image: 
