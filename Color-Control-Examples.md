@@ -2,6 +2,17 @@
 
 # Color Control
 
+
+
+---
+
+Images used: 
+
+https://github.com/leongatys/NeuralImageSynthesis/blob/master/Images/ControlPaper/fig3_style1.jpg
+
+https://github.com/leongatys/NeuralImageSynthesis/blob/master/Images/ControlPaper/fig3_content.jpg
+
+
 ---
 
 **The final output:** 
