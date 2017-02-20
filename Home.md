@@ -8,5 +8,7 @@ Welcome to the Neural-Tools wiki!
 
 # **Color Control:**  
 
+* [Color Control Examples](https://github.com/ProGamerGov/Neural-Tools/wiki/Color-Control-Examples)
+
 * [NeuralImageSynthesis Color Control Examples](https://github.com/ProGamerGov/Neural-Tools/wiki/NeuralImageSynthesis-Color-Control-Examples)
 
