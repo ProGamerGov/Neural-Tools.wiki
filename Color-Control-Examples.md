@@ -1,6 +1,10 @@
 ---
 
-The final output: 
+# Color Control
+
+---
+
+**The final output:** 
 
 ![](https://i.imgur.com/cOJFnqY.png)
 
@@ -8,7 +12,7 @@ The final output:
 
 The process only takes 4 commands (including neural_style.lua) to complete: 
 
-
+---
 
 
 **Step 0 (Possibly Optional):**
@@ -36,7 +40,7 @@ python lum_transfer.py --output_lum2 out_lum6_test_400.png --cp_mode lum2 --outp
 
 ```
 
-Step 4 (Optional): 
+**Step 4 (Optional):** 
 
 ```
 python linear-color-transfer.py --target_image out_combined.png --source_image fig3_content.jpg --output_image out_combined_pca.png
