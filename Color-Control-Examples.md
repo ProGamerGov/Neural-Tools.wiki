@@ -15,6 +15,16 @@ https://github.com/leongatys/NeuralImageSynthesis/blob/master/Images/ControlPape
 
 ---
 
+**The style image is adjusted to match the content image:**
+
+![](https://i.imgur.com/Q7phTme.png)
+
+![](https://i.imgur.com/dRf3yZH.png)
+
+**After Neural-Style:**
+
+![](https://i.imgur.com/hpW8zuf.png)
+
 **The final output:** 
 
 ![](https://i.imgur.com/cOJFnqY.png)
