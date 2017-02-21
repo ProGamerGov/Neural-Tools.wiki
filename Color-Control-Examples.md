@@ -36,7 +36,7 @@ The process only takes 4 commands (including neural_style.lua) to complete:
 ---
 
 
-**Step 0 (Possibly Optional):**
+**Step 0 (Optional Depending On Your Content/Style Image):**
 
 ```
 python linear-color-transfer.py --target_image fig3_style1.jpg --source_image fig3_content.jpg --output_image style_colored_pca.png
