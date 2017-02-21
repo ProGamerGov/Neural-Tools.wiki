@@ -15,3 +15,18 @@ Welcome to the Neural-Tools wiki!
 * [NeuralImageSynthesis Color Control Examples](https://github.com/ProGamerGov/Neural-Tools/wiki/NeuralImageSynthesis-Color-Control-Examples)
 
 * [Color Control Examples From Supplementary Material](https://github.com/ProGamerGov/Neural-Tools/wiki/Color-Control-Examples-From-Supplementary-Material)
+
+
+# Research Papers and Supplementary Material: 
+
+**Controlling Perceptual Factors in Neural Style Transfer:**
+
+Arxiv: https://arxiv.org/abs/1611.07865
+
+* Supplementary Material: http://bethgelab.org/media/uploads/stylecontrol/supplement/
+
+**Preserving Color in Neural Artistic Style Transfer:**
+
+Arxiv: https://arxiv.org/abs/1606.05897
+
+---
