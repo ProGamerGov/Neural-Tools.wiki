@@ -17,6 +17,8 @@
 
 Style Images: https://imgur.com/a/GR9Rj
 
+Imgur Album: https://imgur.com/a/AB7JR
+
 ---
 
 # Luminance-Only Transfer:
@@ -32,5 +34,7 @@ Style Images: https://imgur.com/a/GR9Rj
 ![](https://i.imgur.com/oNmQL6S.jpg) 
 
 Style Images: https://imgur.com/a/GR9Rj
+
+Imgur Album: https://imgur.com/a/2ZSL1
 
 ---
