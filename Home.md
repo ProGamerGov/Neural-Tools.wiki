@@ -21,12 +21,12 @@ Welcome to the Neural-Tools wiki!
 
 **Controlling Perceptual Factors in Neural Style Transfer:**
 
-Arxiv: https://arxiv.org/abs/1611.07865
+* Arxiv: https://arxiv.org/abs/1611.07865
 
 * Supplementary Material: http://bethgelab.org/media/uploads/stylecontrol/supplement/
 
 **Preserving Color in Neural Artistic Style Transfer:**
 
-Arxiv: https://arxiv.org/abs/1606.05897
+* Arxiv: https://arxiv.org/abs/1606.05897
 
 ---
