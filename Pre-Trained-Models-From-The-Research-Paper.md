@@ -1,3 +1,9 @@
+---
+
+Please note that these models are not required for performing Scale Control, or Color Control/Luminance Transfer in Neural-Style.
+
+---
+
 **On Ubuntu, you should be able to use the following commands to download the models:** 
 
 ```
@@ -19,3 +25,5 @@ wget -c --no-check-certificate https://bethgelab.org/media/uploads/stylecontrol/
 ```
 -model_file models/vgg_normalised.caffemodel -proto_file models/VGG_ILSVRC_19_layers_deploy.prototxt
 ```
+
+---
