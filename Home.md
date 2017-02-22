@@ -34,6 +34,6 @@ Welcome to the Neural-Tools wiki!
 
 # Models Used By Leon Gatys: 
 
-* [Pre-Trained Models From Research Papers](https://github.com/ProGamerGov/Neural-Tools/wiki/Pre-Trained-Models-From-The-Research-Paper)
+* [Pre-Trained Models From The Research Papers](https://github.com/ProGamerGov/Neural-Tools/wiki/Pre-Trained-Models-From-The-Research-Paper)
 
 ---
