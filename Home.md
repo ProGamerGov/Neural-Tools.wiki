@@ -31,8 +31,9 @@ Welcome to the Neural-Tools wiki!
 
 * Arxiv: https://arxiv.org/abs/1606.05897
 
+
 # Models Used By Leon Gatys: 
 
-[VGG_ILSVRC_19_layers_conv.caffemodel](https://github.com/ProGamerGov/Neural-Tools/wiki/Pre-Trained-Models-From-The-Research-Paper)
+* [Pre-Trained Models From Research Papers](https://github.com/ProGamerGov/Neural-Tools/wiki/Pre-Trained-Models-From-The-Research-Paper)
 
 ---
