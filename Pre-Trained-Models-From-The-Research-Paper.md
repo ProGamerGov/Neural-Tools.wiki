@@ -6,7 +6,7 @@ wget -c --no-check-certificate https://bethgelab.org/media/uploads/deeptextures/
 wget -c --no-check-certificate https://bethgelab.org/media/uploads/stylecontrol/VGG_ILSVRC_19_layers_conv.caffemodel
 ```
 
-If you are using Neural-Style, then you already have the `vgg_normalised.caffemodel` model file, and the `VGG_ILSVRC_19_layers_deploy.prototxt` prototxt file.
+* If you are using Neural-Style, then you already have the `vgg_normalised.caffemodel` model file, and the `VGG_ILSVRC_19_layers_deploy.prototxt` prototxt file.
 
 **The models can be used in Neural-Style like this:** 
 
