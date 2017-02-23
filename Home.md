@@ -10,13 +10,18 @@ Welcome to the Neural-Tools wiki!
 
 # **Color Control:**  
 
+### Luminance-Only Style Transfer
+
 * [Color Control Examples](https://github.com/ProGamerGov/Neural-Tools/wiki/Color-Control-Examples)
 
 * [Color Control Multires Script](https://github.com/ProGamerGov/Neural-Tools/wiki/Color-Control-Multires-Script)
 
 * [NeuralImageSynthesis Color Control Examples](https://github.com/ProGamerGov/Neural-Tools/wiki/NeuralImageSynthesis-Color-Control-Examples)
 
+### Color Matching (Histogram Style Transfer)
+
 * [Color Control Examples From Supplementary Material](https://github.com/ProGamerGov/Neural-Tools/wiki/Color-Control-Examples-From-Supplementary-Material)
+
 
 
 # Research Papers and Supplementary Material: 
