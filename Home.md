@@ -12,11 +12,11 @@ Welcome to the Neural-Tools wiki!
 
 ### Luminance-Only Style Transfer
 
-* [Color Control Examples](https://github.com/ProGamerGov/Neural-Tools/wiki/Color-Control-Examples)
+* [Luminance-Only Examples](https://github.com/ProGamerGov/Neural-Tools/wiki/Color-Control-Examples)
 
-* [Color Control Multires Script](https://github.com/ProGamerGov/Neural-Tools/wiki/Color-Control-Multires-Script)
+* [Luminance-Only Multires Script](https://github.com/ProGamerGov/Neural-Tools/wiki/Color-Control-Multires-Script)
 
-* [NeuralImageSynthesis Color Control Examples](https://github.com/ProGamerGov/Neural-Tools/wiki/NeuralImageSynthesis-Color-Control-Examples)
+* [NeuralImageSynthesis Luminance-Only Examples](https://github.com/ProGamerGov/Neural-Tools/wiki/NeuralImageSynthesis-Color-Control-Examples)
 
 ### Color Matching (Histogram Style Transfer)
 
