@@ -18,7 +18,7 @@ Welcome to the Neural-Tools wiki!
 
 * [NeuralImageSynthesis Luminance-Only Examples](https://github.com/ProGamerGov/Neural-Tools/wiki/NeuralImageSynthesis-Color-Control-Examples#Luminance-Only-Transfer)
 
-* * [Color Control Examples From Supplementary Material](https://github.com/ProGamerGov/Neural-Tools/wiki/Color-Control-Examples-From-Supplementary-Material)
+* [Color Control Examples From Supplementary Material](https://github.com/ProGamerGov/Neural-Tools/wiki/Color-Control-Examples-From-Supplementary-Material)
 
 ### Color Matching (Histogram Style Transfer)
 
