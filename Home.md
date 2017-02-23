@@ -16,7 +16,7 @@ Welcome to the Neural-Tools wiki!
 
 * [Luminance-Only Multires Script](https://github.com/ProGamerGov/Neural-Tools/wiki/Color-Control-Multires-Script)
 
-* [NeuralImageSynthesis Luminance-Only Examples](https://github.com/ProGamerGov/Neural-Tools/wiki/NeuralImageSynthesis-Color-Control-Examples)
+* [NeuralImageSynthesis Luminance-Only Examples](https://github.com/ProGamerGov/Neural-Tools/wiki/NeuralImageSynthesis-Color-Control-Examples#Luminance-Only-Transfer)
 
 * * [Color Control Examples From Supplementary Material](https://github.com/ProGamerGov/Neural-Tools/wiki/Color-Control-Examples-From-Supplementary-Material)
 
