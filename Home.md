@@ -22,7 +22,7 @@ Welcome to the Neural-Tools wiki!
 
 * [Color Control Examples From Supplementary Material](https://github.com/ProGamerGov/Neural-Tools/wiki/Color-Control-Examples-From-Supplementary-Material)
 
-* [Color Matching Examples](https://github.com/ProGamerGov/Neural-Tools/wiki/Color-Matching)
+* [Color Matching Examples And Multires Script](https://github.com/ProGamerGov/Neural-Tools/wiki/Color-Matching)
 
 # Research Papers and Supplementary Material: 
 
