@@ -8,6 +8,9 @@
 
 ### Neural-Style Multires Example: 
 
-![](https://i.imgur.com/zyEmgtC.png)
+![](https://i.imgur.com/4sKWQyV.png)
+
+Multires Script: https://gist.github.com/ProGamerGov/12a4291849a9d4a838abff36df3922e6
 
 ---
+
