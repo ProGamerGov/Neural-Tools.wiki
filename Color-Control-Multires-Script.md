@@ -13,3 +13,7 @@ The first row shows linear color transfer from the content image, onto the style
 The script used to make the images in the example, can be found here: https://gist.github.com/ProGamerGov/d82ada2290e052fe1a3c7cb9e0fbe0f0
 
 ---
+
+## More Multires scripts can be found [here](https://github.com/ProGamerGov/Neural-Tools/wiki/More-Color-Control-Multires-Scripts).
+
+---
