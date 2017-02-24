@@ -1,0 +1,27 @@
+---
+
+---
+
+## Control Test: 
+
+![](https://i.imgur.com/FvkHjfA.png)
+
+Script: https://gist.github.com/ProGamerGov/76c342f54953053c075578635732dac7
+
+---
+
+## Luminance-Only Transfer: 
+
+![](https://i.imgur.com/ZDjwKXc.png)
+
+Script: https://gist.github.com/ProGamerGov/b8fb9863c8be3002faf40e94b8417e6b
+
+---
+
+## Style to Content, And Content To Style Transfer: 
+
+![](https://i.imgur.com/Nq5FetM.png)
+
+Script: https://gist.github.com/ProGamerGov/f53e207ebeb478bf311c8b53ff8af4f3
+
+---
