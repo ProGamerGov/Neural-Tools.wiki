@@ -14,3 +14,6 @@ Multires Script: https://gist.github.com/ProGamerGov/12a4291849a9d4a838abff36df3
 
 ---
 
+## More Multires scripts can be found [here](https://github.com/ProGamerGov/Neural-Tools/wiki/More-Color-Control-Multires-Scripts).
+
+---
