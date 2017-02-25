@@ -36,3 +36,11 @@ Script: https://gist.github.com/ProGamerGov/631c22f57ae316f35157a7c4b6726e6b
 Script: https://gist.github.com/ProGamerGov/f53e207ebeb478bf311c8b53ff8af4f3
 
 ---
+
+# Control Test With `-original_colors 1`:
+
+![](https://i.imgur.com/2shc8ss.png)
+
+Script: https://gist.github.com/ProGamerGov/31af3e2fefbd669b571a0f5b0f01e015
+
+---
