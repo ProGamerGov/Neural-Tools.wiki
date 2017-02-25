@@ -49,6 +49,6 @@ Script: https://gist.github.com/ProGamerGov/31af3e2fefbd669b571a0f5b0f01e015
 
 ![](https://i.imgur.com/DNXbBLf.png)
 
-Script: 
+Script: https://gist.github.com/ProGamerGov/bf3799f92e6b16a36820bb8177197f80
 
 ---
