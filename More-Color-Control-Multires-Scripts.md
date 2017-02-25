@@ -1,6 +1,6 @@
 ---
 
-Color Control Multires Scripts
+# Color Control Multires Scripts
 
 ---
 
@@ -21,7 +21,7 @@ Script: https://gist.github.com/ProGamerGov/b8fb9863c8be3002faf40e94b8417e6b
 
 ---
 
-#Color Matching: 
+## Color Matching: 
 
 ![](https://i.imgur.com/vtm8K34.png)
 
