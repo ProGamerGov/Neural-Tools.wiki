@@ -37,7 +37,7 @@ Script: https://gist.github.com/ProGamerGov/f53e207ebeb478bf311c8b53ff8af4f3
 
 ---
 
-# Control Test With `-original_colors 1`:
+## Control Test With `-original_colors 1`:
 
 ![](https://i.imgur.com/2shc8ss.png)
 
