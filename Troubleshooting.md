@@ -28,7 +28,7 @@ Traceback (most recent call last):
 ValueError: total size of new array must be unchanged
 ```
 
-The image specified for the `--source_image` parameter, is in not the [RGB color space](https://en.wikipedia.org/wiki/RGB_color_space):
+The image specified for the `--source_image` parameter, is not in the [RGB color space](https://en.wikipedia.org/wiki/RGB_color_space):
 
 ```
 Traceback (most recent call last):
