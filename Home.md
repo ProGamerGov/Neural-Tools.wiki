@@ -27,7 +27,7 @@ Welcome to the Neural-Tools wiki!
 * [Color Matching Examples And Multires Script](https://github.com/ProGamerGov/Neural-Tools/wiki/Color-Matching)
 
 
-# Scale Control For High Resolution
+# Scale Control For High Resolution:
 
 * This feature was first implemented with the Multires process/technique by [jcjohnson](https://github.com/jcjohnson). 
 
