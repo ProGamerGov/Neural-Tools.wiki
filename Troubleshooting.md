@@ -52,7 +52,7 @@ Or you can use different software to change the problem image's color space.
 The image specified for the `--source_image` parameter, has an "embedded color profile":
 
 ```
-ubuntu@ip-Address:~/neural-style$ python linear-color-transfer.py --target_image target.png --source_image source.png --output_image style_colored_pca.png
+ubuntu@ip-Address:~/neural-style$ python linear-color-transfer.py --target_image target.png --source_image source.png --output_image output_pca.png
 Traceback (most recent call last):
   File "linear-color-transfer.py", line 67, in <module>
     output_img = match_color(target_img, source_img, mode=transfer_mode, eps=float(eps_value))
@@ -62,5 +62,15 @@ ValueError: operands could not be broadcast together with shapes (2000,2000,3) (
 ubuntu@ip-Address:~/neural-style$
 ```
 
- 
+```
+ubuntu@ip-Address:~/neural-style$ python linear-color-transfer.py --target_image target.png --source_image source.png --output_image output_pca.png
+Traceback (most recent call last):
+  File "linear-color-transfer.py", line 67, in <module>
+    output_img = match_color(target_img, source_img, mode=transfer_mode, eps=float(eps_value))
+  File "linear-color-transfer.py", line 62, in match_color
+    matched_img += mu_s
+ValueError: operands could not be broadcast together with shapes (2948,1944,4) (3,) (2948,1944,4)
+ubuntu@ip-Address:~/neural-style$
+```
+
 ---
