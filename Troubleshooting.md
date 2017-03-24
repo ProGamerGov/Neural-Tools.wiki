@@ -62,6 +62,8 @@ ValueError: operands could not be broadcast together with shapes (2000,2000,3) (
 ubuntu@ip-Address:~/neural-style$
 ```
 
+The image specified for the `--target_image` parameter, has an "embedded color profile":
+
 ```
 ubuntu@ip-Address:~/neural-style$ python linear-color-transfer.py --target_image target.png --source_image source.png --output_image output_pca.png
 Traceback (most recent call last):
