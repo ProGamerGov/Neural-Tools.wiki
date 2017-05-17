@@ -12,6 +12,12 @@ This issue can often occur on [Amazon Web Services (AWS)](https://en.wikipedia.o
 
 ---
 
+# Update: 
+
+I am currently testing a new branch of the code which will solve all the color space related issues. This branch can be selected through the normal way through Gitub's menus, or by this link: https://github.com/ProGamerGov/Neural-Tools/tree/Automatic-RGB-Conversion
+
+---
+
 ## Image Color Space Problems: 
 
 ---
