@@ -46,6 +46,10 @@ Welcome to the Neural-Tools wiki!
 
 * Arxiv: https://arxiv.org/abs/1606.05897
 
+**A Neural Algorithm of Artistic Style:**
+
+* Arxiv: https://arxiv.org/abs/1508.06576
+
 
 # Models Used By Leon Gatys: 
 
