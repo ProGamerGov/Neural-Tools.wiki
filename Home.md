@@ -62,9 +62,3 @@ Welcome to the Neural-Tools wiki!
 * [Troubleshooting Common Issues](https://github.com/ProGamerGov/Neural-Tools/wiki/Troubleshooting)
 
 ---
-
-# **Other Projects Based On Leon Gatys' Color Manipulation Code:** 
-
-[VaKonS' colorizer](https://github.com/VaKonS/colorizer)
-
----
